@@ -3,10 +3,10 @@ type: concept
 title: stage_fixed
 source: "https://lefthook.dev/configuration/stage_fixed/"
 path: /configuration/stage_fixed/
-updated: 2026-11-27
+updated: 2026-11-29
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-11-27T15:33:46.633Z"
+  generated_at: "2026-11-29T10:11:58.100Z"
 ---
 ---
 title: "stage_fixed"

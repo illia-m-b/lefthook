@@ -3,10 +3,10 @@ type: concept
 title: LEFTHOOK_EXCLUDE
 source: "https://lefthook.dev/usage/envs/LEFTHOOK_EXCLUDE/"
 path: /usage/envs/LEFTHOOK_EXCLUDE/
-updated: 2026-11-27
+updated: 2026-11-29
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-11-27T15:33:46.651Z"
+  generated_at: "2026-11-29T10:11:58.120Z"
 ---
 ---
 title: "LEFTHOOK_EXCLUDE"

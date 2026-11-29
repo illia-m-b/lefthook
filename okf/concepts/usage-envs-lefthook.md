@@ -3,10 +3,10 @@ type: concept
 title: LEFTHOOK
 source: "https://lefthook.dev/usage/envs/LEFTHOOK/"
 path: /usage/envs/LEFTHOOK/
-updated: 2026-11-27
+updated: 2026-11-29
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-11-27T15:33:46.650Z"
+  generated_at: "2026-11-29T10:11:58.118Z"
 ---
 ---
 title: "LEFTHOOK"

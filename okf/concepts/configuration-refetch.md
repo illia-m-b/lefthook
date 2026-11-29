@@ -3,10 +3,10 @@ type: concept
 title: refetch
 source: "https://lefthook.dev/configuration/refetch/"
 path: /configuration/refetch/
-updated: 2026-11-27
+updated: 2026-11-29
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-11-27T15:33:46.629Z"
+  generated_at: "2026-11-29T10:11:58.096Z"
 ---
 ---
 title: "refetch"
